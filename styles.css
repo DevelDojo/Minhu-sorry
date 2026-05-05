@@ -1,0 +1,155 @@
+body {
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    flex-direction: column;
+    gap: 5;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f8e9d6; /* Romantic background color */
+}
+
+.love-message, .and-message, .sorry-message {
+    text-align: center;
+}
+
+.love-text, .and-text, .sorry-text {
+    font-size: 24px;
+    margin: 0;
+}
+
+.love-text {
+    color: #000000; /* Romantic red color */
+    animation: heartbeat 1.5s infinite;
+}
+
+.heart-icon {
+    color: #ff2d55; /* Romantic red color for the heart icon */
+    margin: 0 5px;
+    animation: rotateHeart 3s infinite linear; /* Rotation animation */
+}
+
+.and-text {
+    color: #333; /* Dark gray color for 'and' */
+}
+
+.sorry-text {
+    color: #009688; /* Teal color for 'I Am Sorry' */
+    animation: heartbeat 1.5s infinite alternate; /* Enhanced animation */
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+}
+
+@keyframes rotateHeart {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn {
+    display: flex;
+    gap: 30px;
+}
+
+.yes {
+    padding: 3px 16px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: "Comic Neue", cursive;
+    font-weight: 700;
+    color: white;
+    font-style: normal;
+    background-color: rgb(56, 255, 1);
+}
+
+.no,
+#not {
+    padding: 3px 16px;
+    text-decoration: none;
+    font-size: 25px;
+    border-radius: 10px;
+    border: none;
+    font-family: "Comic Neue", cursive;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    background-color: red;
+}
+
+#not-allowed{
+    display: none;
+}
+
+.hide {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Yes page */
+
+.yes-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0 40px 0 40px;
+    min-height: 100vh;
+    min-width: 80vw;
+    overflow-x: hidden;
+    background-color: peachpuff;
+    overflow: hidden;
+}
+
+.back {
+    margin-top: 10px;
+    padding: 6px 16px;
+    text-decoration: none;
+    font-size: 25px;
+    border-radius: 10px;
+    font-family: "Comic Neue", cursive;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+    background-color: rgb(135, 58, 0);
+}
+
+.name-1 {
+    font-size: 20px;
+    color: #ff2d55; /* Romantic red color for the name */
+    margin-left: 0vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.name-1 > div {
+    margin-left: 10px;
+}
+
+.ques {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0px;
+}
